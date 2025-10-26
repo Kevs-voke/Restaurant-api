@@ -1,0 +1,31 @@
+#spring:
+#  config:
+#    import: "optional:dotenv:./.env"
+#  r2dbc:
+#    url: ${DB_R2DBC_URL}
+#    username: ${DB_R2DBC_USERNAME}
+#    password: ${DB_R2DBC_PASSWORD}
+#    pool:
+#      initial-size: 5
+#      max-size: 20
+#
+#  flyway:
+#    enabled: true
+#    url: ${DB_JDBC_URL}
+#    user: ${DB_JDBC_USERNAME}
+#    password: ${DB_JDBC_PASSWORD}
+#    locations: classpath:db/migration
+#    baseline-on-migrate: true
+
+#spring:
+#  r2dbc:
+#    url: r2dbc:postgresql://localhost:5432/restaurant_db
+#    username: normal
+#    password: 0000
+#  flyway:
+#    url: jdbc:postgresql://localhost:5432/restaurant_db
+#    user: normal
+#    password: 0000
+#    enabled: true
+#    locations: classpath:db/migration
+#    baseline-on-migrate: true
